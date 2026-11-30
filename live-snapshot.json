@@ -1,22 +1,22 @@
 {
-  "synced_at": "2026-11-27 17:35:04",
+  "synced_at": "2026-11-30 20:26:37",
   "combin_id": "261944300000051189",
   "combin_name": "翻81681",
   "manager": "聪明的企业家6",
   "account": {
     "initial_principal": 50000,
     "principal_label": "人为控制实际本金5万",
-    "total_assets": 37040.69,
-    "total_return_pct": -25.92,
-    "position_pct": 130.94,
+    "total_assets": 39327.69,
+    "total_return_pct": -21.34,
+    "position_pct": 129.14,
     "cash": -11461.31,
-    "pos_value": 48502.0,
+    "pos_value": 50789.0,
     "start_date": "2026年07月14日",
     "deal_rate": 33.33,
     "deal_win": 5,
     "deal_fail": 10,
-    "daily_pnl": 4496.0,
-    "prev_total_assets": 32544.69,
+    "daily_pnl": 2287.0,
+    "prev_total_assets": 37040.69,
     "basis": "东财权威收盘(09-22): 总资产53,287.44(+6.57%), 仓位82.53%, 现金9,307.44, 成交胜率38.46%(5胜8负). 持仓: 沃尔核材1000股@17.034现16.84(-1.98%)/康龙化成300股@43.544现44.46(-1.48%)/彤程200股@72.393现69.01(-4.14%). 当日盈亏-1,137.00(=收盘53,287.44-昨收54,424.44), 今日无调仓"
   },
   "prev_snapshot_note": null,
@@ -26,30 +26,30 @@
       "code": "002487",
       "shares": 200,
       "cost": 50.681,
-      "price": 26.09,
-      "pct": 7.28,
-      "return_pct": -48.52,
-      "days": 51
+      "price": 27.47,
+      "pct": 5.29,
+      "return_pct": -45.8,
+      "days": 54
     },
     {
       "name": "金安国纪",
       "code": "002636",
       "shares": 400,
       "cost": 81.705,
-      "price": 51.46,
-      "pct": 10.0,
-      "return_pct": -37.02,
-      "days": 67
+      "price": 56.15,
+      "pct": 9.11,
+      "return_pct": -31.28,
+      "days": 70
     },
     {
       "name": "康龙化成",
       "code": "300759",
       "shares": 500,
       "cost": 42.927,
-      "price": 45.4,
-      "pct": 11.11,
-      "return_pct": 5.76,
-      "days": 74
+      "price": 45.67,
+      "pct": 0.59,
+      "return_pct": 6.39,
+      "days": 77
     }
   ],
   "recent_trades": [
