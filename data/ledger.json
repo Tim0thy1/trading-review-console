@@ -1,19 +1,19 @@
 {
   "_meta": {
     "desc": "模拟盘完整账本 v2：由东财全量调仓+账户权威数据重建。已了结分票除兖矿/大金为 app 已验证外，其余由调仓记录自动核算；equity_points 为逐日净值序列（锚点+分段校正，末点对齐权威总资产）。",
-    "generated_at": "2026-12-03",
-    "data_date": "2026-12-03",
+    "generated_at": "2026-12-04",
+    "data_date": "2026-12-04",
     "equity_rebuild": "daily-sequence(gen_ledger)"
   },
   "account": {
-    "nominal_assets": 988511.69,
+    "nominal_assets": 986224.69,
     "nominal_return_pct": 0.36,
-    "real_assets": 38511.69,
-    "real_return_pct": -22.98,
-    "position_pct": 129.76,
+    "real_assets": 36224.69,
+    "real_return_pct": -27.55,
+    "position_pct": 131.64,
     "cash": -11461.31,
     "start_date": "2026年07月14日",
-    "daily_pnl_today": 144.0,
+    "daily_pnl_today": -2287.0,
     "survey": {
       "日收益率": -0.1,
       "5日收益率": 0.32,
@@ -1069,6 +1069,10 @@
     {
       "date": "2026-12-03",
       "close": 38511.69
+    },
+    {
+      "date": "2026-12-04",
+      "close": 36224.69
     }
   ],
   "daily_calendar": [
@@ -1683,6 +1687,12 @@
       "close": 38511.69,
       "daily_pnl": 144.0,
       "cum_return_pct": -22.98
+    },
+    {
+      "date": "2026-12-04",
+      "close": 36224.69,
+      "daily_pnl": -2287.0,
+      "cum_return_pct": -27.55
     }
   ],
   "summary": {
