@@ -548,5 +548,10 @@
     "date": "2026-12-16",
     "close": 36840.69,
     "source": "authority(东财)"
+  },
+  {
+    "date": "2026-12-17",
+    "close": 36860.75,
+    "source": "authority(东财)"
   }
 ]
